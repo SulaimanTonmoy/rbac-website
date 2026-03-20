@@ -130,28 +130,7 @@ Default values are used for:
 - API URL: `http://localhost:3001`
 - JWT Secret: Matches backend
 
-## Project Structure
 
-```
-rbac-system/
-├── rbac-frontend/          # Next.js frontend
-│   ├── src/
-│   │   ├── app/           # App Router pages
-│   │   ├── components/    # React components
-│   │   ├── contexts/      # React contexts
-│   │   ├── lib/           # Utilities and API
-│   │   └── config/        # Configuration
-│   └── package.json
-├── rbac-backend/           # NestJS backend
-│   ├── src/
-│   │   ├── auth/          # Authentication module
-│   │   ├── users/         # User management
-│   │   ├── entities/      # Database entities
-│   │   ├── config/        # Configuration
-│   │   └── seeds/         # Database seeding
-│   └── package.json
-└── README.md
-```
 
 ## Key Features Explained
 
